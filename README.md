@@ -94,10 +94,11 @@ public sealed record Developer
 ## ✍️ Últimos artigos
 
 <!-- BLOG-POST-LIST:START -->
-- [Do alerta ao pull request: investigação automática de erros .NET com Grafana, MCP e Claude](https://marraia.medium.com/)
-- [Conectando seu pod (K8s) .NET 9 no Databricks](https://marraia.medium.com/)
-- [Estratégias de escala com KEDA em suas aplicações em .NET 6.0](https://marraia.medium.com/)
-- [Utilização do KeyCloak em aplicações .NET 6.0](https://marraia.medium.com/)
+- [Do alerta ao pull request: investigação automática de erros .NET com Grafana, MCP e Claude](https://marraia.medium.com/do-alerta-ao-pull-request-investiga%C3%A7%C3%A3o-autom%C3%A1tica-de-erros-net-com-grafana-mcp-e-claude-66c096714a13?source=rss-68d3f51e2565------2)
+- [Conectando seu pod&lpar;K8s&rpar; .Net 9 no Databricks](https://marraia.medium.com/conectando-seu-pod-k8s-net-9-no-databricks-098b7a56d5fb?source=rss-68d3f51e2565------2)
+- [Estratégias de escala com KEDA em suas aplicações em .NET 6.0](https://medium.com/opanehtech/estrat%C3%A9gias-de-escala-com-keda-em-suas-aplica%C3%A7%C3%B5es-em-net-6-0-88bddb542d03?source=rss-68d3f51e2565------2)
+- [Utilização do KeyCloak em aplicações NET 6.0](https://marraia.medium.com/utiliza%C3%A7%C3%A3o-do-keycloak-em-aplica%C3%A7%C3%B5es-net-6-0-4a787520c85b?source=rss-68d3f51e2565------2)
+- [Estratégias de escala com KEDA em suas aplicações em .NET 6.0](https://marraia.medium.com/estrat%C3%A9gias-de-escala-com-keda-em-suas-aplica%C3%A7%C3%B5es-em-net-6-0-77e58c85f9af?source=rss-68d3f51e2565------2)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [Ver todos no Medium](https://marraia.medium.com/)
