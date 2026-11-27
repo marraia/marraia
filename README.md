@@ -12,7 +12,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fernando-abreu-mendes/)
 [![Medium](https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://marraia.medium.com/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fernando.abreu@gmail.com)
-[![Seguir no GitHub](https://img.shields.io/badge/Seguir-@marraia-512BD4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/marraia)
+[![Seguir no GitHub](https://img.shields.io/badge/Seguir-%40marraia-512BD4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/marraia)
 
 <img src="https://komarev.com/ghpvc/?username=marraia&label=Visualiza%C3%A7%C3%B5es&color=512BD4&style=flat-square" alt="Visualizações do perfil"/>
 
